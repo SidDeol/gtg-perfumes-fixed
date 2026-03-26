@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GTG Perfumes</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">GTG</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Shop</a></li>
+        <li><a href="#">Fragrance</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="hero">
+    <h1>Live your best life.</h1>
+    <p>10x more hydration<br>9 ingredients<br>20K+ happy customers</p>
+    <a href="#" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Product Showcase -->
+  <section class="product">
+    <div class="gallery">
+      <img id="main-image" src="assets/thumb-1.png" alt="Perfume">
+      <div class="thumbnails">
+        <img src="assets/thumb-1.png" data-img="assets/thumb-1.png">
+        <img src="assets/thumb-2.png" data-img="assets/thumb-2.png">
+        <img src="assets/thumb-3.png" data-img="assets/thumb-3.png">
+        <img src="assets/thumb-4.png" data-img="assets/thumb-4.png">
+      </div>
+      <div class="controls">
+        <button id="prev">←</button>
+        <button id="next">→</button>
+      </div>
+      <div id="dots" class="dots"></div>
+    </div>
+
+    <div class="options">
+      <h2>GTG Perfumes</h2>
+      <p>GTG perfumes are made with only the highest quality ingredients. Designed to last all day.</p>
+
+      <h3>Choose Your Fragrance</h3>
+      <div id="fragrance-group">
+        <label><input type="radio" name="fragrance" value="signature"> Signature Scent - Most Popular</label>
+        <label><input type="radio" name="fragrance" value="lavender"> Lavender</label>
+        <label><input type="radio" name="fragrance" value="citrus"> Citrus</label>
+      </div>
+
+      <h3>Purchase Type</h3>
+      <div id="purchase-group">
+        <label><input type="radio" name="purchase" value="single"> Single</label>
+        <label><input type="radio" name="purchase" value="subscription-single"> Single Subscription</label>
+        <div class="expandable" id="single-subscription">
+          <p>Subscribe to receive one bottle every month. Save 20% compared to buying individually.</p>
+        </div>
+        <label><input type="radio" name="purchase" value="subscription-double"> Double Subscription</label>
+        <div class="expandable" id="double-subscription">
+          <p>Subscribe to receive two bottles every month. Save 30% compared to buying individually.</p>
+        </div>
+      </div>
+
+      <a id="add-to-cart" href="#" class="btn">Add to Cart</a>
+    </div>
+  </section>
+
+  <!-- Collection -->
+  <section class="collection">
+    <h2>Our Collection</h2>
+    <ul>
+      <li>Signature Supreme</li>
+      <li>Signature Scents</li>
+      <li>Signature Scents</li>
+      <li>Signature Scents</li>
+    </ul>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat"><span class="count" data-target="84">0</span>% reported better hydration</div>
+    <div class="stat"><span class="count" data-target="78">0</span>% reported better skin</div>
+    <div class="stat"><span class="count" data-target="89">0</span>% reported better scent</div>
+    <div class="stat"><span class="count" data-target="90">0</span>% reported better mood</div>
+  </section>
+
+  <!-- Comparison Chart -->
+  <section class="comparison">
+    <h2>Why GTG is the #1 Choice</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>GTG</th>
+          <th>Competitor A</th>
+          <th>Competitor B</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Quality Ingredients</td>
+          <td>Premium</td>
+          <td>Standard</td>
+          <td>Basic</td>
+        </tr>
+        <tr>
+          <td>Longevity</td>
+          <td>All Day</td>
+          <td>6 Hours</td>
+          <td>4 Hours</td>
+        </tr>
+        <tr>
+          <td>Price</td>
+          <td>$29</td>
+          <td>$35</td>
+          <td>$25</td>
+        </tr>
+        <tr>
+          <td>Customer Satisfaction</td>
+          <td>95%</td>
+          <td>80%</td>
+          <td>70%</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2023 GTG Perfumes. All rights reserved.</p>
+  </footer>
+
+  <script src="js/gallery.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+</html>
